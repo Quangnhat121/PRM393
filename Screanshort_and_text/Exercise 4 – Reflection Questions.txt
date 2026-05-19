@@ -1,0 +1,15 @@
+1. Mục đích của lệnh flutter doctor là gì?
+Lệnh flutter doctor được dùng để kiểm tra môi trường phát triển Flutter trên máy tính. Nó giúp phát hiện các thành phần còn thiếu hoặc cấu hình chưa đúng như Flutter SDK, Android SDK, Visual Studio, thiết bị giả lập và các plugin cần thiết.
+
+2.Tệp nào đóng vai trò là điểm bắt đầu (entry point) của một ứng dụng Flutter?
+Tệp main.dart trong thư mục lib/ là điểm bắt đầu của ứng dụng Flutter. Hàm main() bên trong tệp này sẽ được thực thi đầu tiên khi ứng dụng chạy.
+
+3. Giải thích sự khác nhau giữa Hot Reload và Hot Restart.
+Hot Reload: là tính năng giúp cập nhật nhanh những thay đổi trong mã nguồn mà không cần khởi động lại toàn bộ ứng dụng. Khi sử dụng Hot Reload, Flutter sẽ tải phần code mới vào ứng dụng đang chạy và giữ nguyên trạng thái hiện tại, ví dụ như dữ liệu nhập vào hoặc màn hình đang mở. Tính năng này rất hữu ích khi chỉnh sửa giao diện hoặc thay đổi nhỏ trong code vì giúp tiết kiệm thời gian phát triển.
+Hot Restart: sẽ khởi động lại toàn bộ ứng dụng từ đầu. Khi thực hiện Hot Restart, tất cả trạng thái hiện tại của ứng dụng sẽ bị xóa và app chạy lại giống như vừa mới mở. Hot Restart thường được sử dụng khi có những thay đổi lớn trong logic chương trình hoặc khi Hot Reload không cập nhật đúng các thay đổi mới.
+
+4. runApp() xây dựng cây widget (widget tree) như thế nào?
+runApp() nhận một widget gốc và hiển thị nó trên màn hình. Sau đó Flutter xây dựng một cây widget (widget tree) bằng cách lồng các widget con bên trong widget cha. Cây widget này mô tả toàn bộ giao diện của ứng dụng và Flutter sẽ render nó lên màn hình.
+
+5. Mô tả cách kiến trúc của Flutter hỗ trợ phát triển đa nền tảng.
+Flutter sử dụng một codebase duy nhất bằng ngôn ngữ Dart để phát triển ứng dụng cho nhiều nền tảng như Android, iOS, Windows, Web và macOS. Flutter có rendering engine riêng nên giao diện được hiển thị nhất quán trên mọi nền tảng mà không phụ thuộc vào các thành phần giao diện gốc của hệ điều hành. Điều này giúp tiết kiệm thời gian phát triển và bảo trì ứng dụng.
